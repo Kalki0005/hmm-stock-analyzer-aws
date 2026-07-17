@@ -1,0 +1,8 @@
+streamlit
+yfinance
+hmmlearn
+numpy
+pandas
+matplotlib
+seaborn
+boto3
